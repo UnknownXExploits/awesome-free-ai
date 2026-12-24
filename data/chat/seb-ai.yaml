@@ -1,16 +1,39 @@
 id: seb-ai
 name: Seb AI
 category: chat
-url: https://sebaioffical.lovable.app
-summary: Free AI chat from Seb AI Inc with no sign-up; free S1 Mini, S1, S1 Pro, S2 Coder and S3, premium S4 and S4.1, plus API, tools and reasoning.
-free_tier:
-  kind: free-plan
-  signup: none
-  requires_card: false
-  limits: "Free models S1 Mini, S1, S1 Pro, S2 Coder and S3; S4 and S4.1 are premium"
-  what_you_get: "Free chat with no sign-up, API, tools and reasoning"
-catch: "Premium S4 and S4.1 models are not part of the free tier"
-status: active
-verified: 2026-12-24
-source: https://sebaioffical.lovable.app
+url: https://sebaioffical.lovable.app/
+summary: "Free chat with Seb AI on free models plus a daily allowance of premium-model messages."
+free_type: permanent
+limits: "Unlimited messages with free Models; 12 premium Models per day; no API Credits; resets 00:00 UTC"
+access:
+- web
+requires:
+  account: null
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: caution
+data_use: "Privacy says it does not sell personal data or use it for third-party advertising; Terms license content to run and improve the service, and training use is not stated."
 affiliation: none
+notes: "Submitted by Seb AI's maker. The Terms list S1, S1 Pro, S1 Mini, S2, S3, S4, S4.1, Coder and SebImage but do not say which models are free or premium."
+watch:
+  url: https://sebaioffical.lovable.app/terms
+  contains:
+  - unlimited messages with free Models
+  - 12 messages per day with premium Models
+status: unverified
+last_verified: null
+added: '2026-12-24'
+evidence:
+- url: https://sebaioffical.lovable.app/terms
+  quote: "Free (£0): unlimited messages with free Models and 12 messages per day with premium Models. No API Credits are included."
+  checked: '2026-12-24'
+- url: https://sebaioffical.lovable.app/terms
+  quote: "Daily message allowances reset at 00:00 Coordinated Universal Time (UTC) and do not roll over."
+  checked: '2026-12-24'
+- url: https://sebaioffical.lovable.app/privacy
+  quote: "We do not sell your personal data and do not use it for third-party advertising."
+  checked: '2026-12-24'
+- url: https://sebaioffical.lovable.app/terms
+  quote: "You grant Seb AI a worldwide, non-exclusive, royalty-free licence to host, store, process, transmit and display your Content solely as necessary to provide, maintain, secure and improve the Services"
+  checked: '2026-12-24'
