@@ -1,0 +1,16 @@
+id: seb-ai
+name: Seb AI
+category: chat
+url: https://sebaioffical.lovable.app
+summary: Free AI chat from Seb AI Inc with no sign-up; free S1 Mini, S1, S1 Pro, S2 Coder and S3, premium S4 and S4.1, plus API, tools and reasoning.
+free_tier:
+  kind: free-plan
+  signup: none
+  requires_card: false
+  limits: "Free models S1 Mini, S1, S1 Pro, S2 Coder and S3; S4 and S4.1 are premium"
+  what_you_get: "Free chat with no sign-up, API, tools and reasoning"
+catch: "Premium S4 and S4.1 models are not part of the free tier"
+status: active
+verified: 2026-12-24
+source: https://sebaioffical.lovable.app
+affiliation: none
